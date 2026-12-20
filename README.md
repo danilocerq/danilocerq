@@ -1,12 +1,12 @@
-<img src="assets/hero.svg" width="100%" alt="Danilo Cerqueira, Analytics Engineer. Ex numeris, ordo.">
+<img src="hero.svg" width="100%" alt="Danilo Cerqueira, Analytics Engineer. Ex numeris, ordo.">
 
 Analytics Engineer no Rio de Janeiro. Construo dados de ponta a ponta no Databricks: da ingestão ao dashboard, a modelos de previsão e a assistentes de IA. Hoje faço projetos e consultoria pela Obelliscus.
 
-<img src="assets/projetos.svg" width="100%" alt="Projetos: plataforma de dados com 800+ testes no dbt, dashboard executivo com 38 medidas DAX validadas, previsão de demanda com 6.054 séries, assistente RAG com 815 trechos indexados.">
+<img src="projetos.svg" width="100%" alt="Projetos: plataforma de dados com 800+ testes no dbt, dashboard executivo com 38 medidas DAX validadas, previsão de demanda com 6.054 séries, assistente RAG com 815 trechos indexados.">
 
-<img src="assets/base.svg" width="100%" alt="Stack e certificações: Databricks Data Engineer e Data Analyst Associate, Claude Certified Developer e Associate.">
+<img src="base.svg" width="100%" alt="Stack e certificações: Databricks Data Engineer e Data Analyst Associate, Claude Certified Developer e Associate.">
 
-<p><a href="https://danilocerq.github.io"><img src="assets/btn-portfolio.svg" width="33.33%" alt="Portfólio"></a><a href="https://www.linkedin.com/in/danilocerqueiradados"><img src="assets/btn-linkedin.svg" width="33.33%" alt="LinkedIn"></a><a href="mailto:danilocsantos2005@gmail.com"><img src="assets/btn-email.svg" width="33.33%" alt="E-mail: danilocsantos2005@gmail.com"></a></p>
+<p><a href="https://danilocerq.github.io"><img src="btn-portfolio.svg" width="33.33%" alt="Portfólio"></a><a href="https://www.linkedin.com/in/danilocerqueiradados"><img src="btn-linkedin.svg" width="33.33%" alt="LinkedIn"></a><a href="mailto:danilocsantos2005@gmail.com"><img src="btn-email.svg" width="33.33%" alt="E-mail: danilocsantos2005@gmail.com"></a></p>
 
 <details>
 <summary>English</summary>
